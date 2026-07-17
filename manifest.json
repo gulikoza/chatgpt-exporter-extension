@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Chat Exporter",
+  "version": "1.0",
+  "description": "Click the toolbar button to export the current ChatGPT conversation as an HTML file. Does nothing until clicked.",
+  "action": {
+    "default_title": "Export this ChatGPT chat"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
